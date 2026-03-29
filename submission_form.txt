@@ -1,0 +1,31 @@
+===================================================
+SUBMISSION FORM — HACKER PROJECT
+===================================================
+Name            : Shreya V
+Roll Number     : 727823TUCY044
+Project Name    : USB Drop Attack Simulator
+Project Category: Social Engineering / Physical Attack Simulation
+Department      : BE-CSE (Cyber Security)
+---------------------------------------------------
+GitHub URL      : https://github.com/<your-username>/hacker-skct-727823TUCY044
+Total Commits   : 7+ (spread across 3+ days)
+---------------------------------------------------
+Tools Used      :
+  - Python 3.10+
+  - Kali Linux (VirtualBox VM)
+  - Metasploitable2 (target VM)
+  - colorama, tabulate, PyYAML, pytest
+  - Jupyter Notebook
+---------------------------------------------------
+Lab Run Details :
+  Pipeline File : pipeline_727823TUCY044.yml
+  Stage 1       : setup_lab.py — environment preparation
+  Stage 2       : run_tool.py — tool execution (3 test cases)
+  Stage 3       : analyze_results.py — JSON analysis + report
+---------------------------------------------------
+One-line Summary:
+  A Python-based educational simulator that models three USB drop
+  attack vectors (LNK shortcut, AutoRun INF, BadUSB/HID emulation)
+  to demonstrate risks and defensive countermeasures in an isolated
+  Kali Linux VM lab environment.
+===================================================

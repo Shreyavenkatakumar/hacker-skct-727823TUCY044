@@ -1,0 +1,69 @@
+project_name: USB_Drop_Attack_Simulator_727823TUCY044
+roll_number: "727823TUCY044"
+student_name: Shreya V
+department: BE-CSE (Cyber Security)
+date: "2025-01-15"
+
+pipeline:
+  name: usb_drop_attack_pipeline
+  description: >
+    3-stage educational pipeline simulating USB drop attack scenarios.
+    All testing performed in isolated Kali Linux VM environment.
+
+  stages:
+    - stage: 1
+      name: setup_lab
+      script: setup_lab.py
+      description: Verify environment, install dependencies, create directory structure
+      outputs:
+        - logs/setup_lab.log
+        - simulation_output/
+        - logs/
+        - reports/
+
+    - stage: 2
+      name: run_tool
+      script: run_tool.py
+      description: Execute USB Drop Attack Simulator for all 3 test cases
+      depends_on: setup_lab
+      outputs:
+        - simulation_output/tc1_lnk_shortcut_social_engineering_result.json
+        - simulation_output/tc2_autorun_inf_on_windows_7_result.json
+        - simulation_output/tc3_badusb_hid_keyboard_emulation_result.json
+        - simulation_output/summary_report.json
+        - logs/run_tool.log
+
+    - stage: 3
+      name: analyze_results
+      script: analyze_results.py
+      description: Parse JSON outputs, generate analysis table and text report
+      depends_on: run_tool
+      outputs:
+        - reports/analysis_report.txt
+
+  environment:
+    platform: Kali Linux (VirtualBox VM)
+    python_version: "3.10+"
+    isolation: "Airgapped VM — Metasploitable2 target VM on host-only network"
+
+  test_cases:
+    - id: TC1
+      name: LNK Shortcut Social Engineering
+      payload_type: lnk_autorun
+      target_os: Windows 10 (22H2)
+      autorun_enabled: false
+      expected_risk: HIGH
+
+    - id: TC2
+      name: AutoRun INF on Legacy Windows 7
+      payload_type: autorun_inf
+      target_os: Windows 7 SP1 (Legacy)
+      autorun_enabled: true
+      expected_risk: MEDIUM
+
+    - id: TC3
+      name: BadUSB HID Keyboard Emulation
+      payload_type: hid_emulation
+      target_os: Windows 10 / Linux / macOS (any)
+      autorun_enabled: false
+      expected_risk: CRITICAL

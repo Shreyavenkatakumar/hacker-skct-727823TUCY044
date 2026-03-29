@@ -1,0 +1,16 @@
+{
+    "scenario": "TC3 BadUSB HID Keyboard Emulation",
+    "timestamp": "2026-03-29T07:10:15.100798",
+    "device": "<USBDevice label=CHARGER_CABLE serial=XT4X1248E2NM cap=0GB>",
+    "target_os": "Windows 10 / Linux / macOS (any)",
+    "autorun_enabled": false,
+    "payload_type": "hid_emulation",
+    "payload_filename": "HID_payload.txt",
+    "payload_technique": "Rubber Ducky-style HID injection",
+    "payload_risk": "CRITICAL",
+    "payload_md5": "48f2cf1f4e7b61d6f657f68dfa3b23ad",
+    "simulated_cmd_preview": "DELAY 1000\nGUI r\nDELAY 500\nSTRING powershell -nop -w hidden -c ...\nENTER...",
+    "detection_bypass": true,
+    "user_interaction_required": false,
+    "attack_success_simulated": false
+}

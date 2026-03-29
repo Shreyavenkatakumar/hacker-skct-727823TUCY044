@@ -1,0 +1,11 @@
+2026-03-29 07:10:15,097 [INFO] USBDropAttackSimulator initialized.
+2026-03-29 07:10:15,098 [INFO] USB Device created: PRIZE_USB | Serial: QT7CDC4N63OL
+2026-03-29 07:10:15,098 [INFO] Payload generated: lnk_autorun | MD5: 96e935d05fd02866751934fe0bfa7d25
+2026-03-29 07:10:15,099 [INFO] Scenario completed: TC1 LNK Shortcut Social Engineering | Success=True
+2026-03-29 07:10:15,099 [INFO] USB Device created: CONFERENCE_USB | Serial: IV49T61W4W6M
+2026-03-29 07:10:15,099 [INFO] Payload generated: autorun_inf | MD5: a06bde01f04a4edf4dcb90b642910d64
+2026-03-29 07:10:15,100 [INFO] Scenario completed: TC2 AutoRun INF on Windows 7 | Success=True
+2026-03-29 07:10:15,100 [INFO] USB Device created: CHARGER_CABLE | Serial: XT4X1248E2NM
+2026-03-29 07:10:15,100 [INFO] Payload generated: hid_emulation | MD5: 48f2cf1f4e7b61d6f657f68dfa3b23ad
+2026-03-29 07:10:15,101 [INFO] Scenario completed: TC3 BadUSB HID Keyboard Emulation | Success=False
+2026-03-29 07:10:15,102 [INFO] Summary report written: simulation_output/summary_report.json
